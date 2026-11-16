@@ -1,8 +1,6 @@
 # ⚠️ IMPORTANT NOTICE ⚠️
 
-## **As of 15th April 2026 this project will no longer be maintained via GitHub and may be out of date.**
-
-**I will update this extension exclusively via the [Chrome Web Store](https://chromewebstore.google.com/detail/patch-collector/oimeamnghaeobjknbcgjmcpheplnmjpg) from now on. Moving forward, this project will no longer be updated on GitHub.**
+## **This project will be receiving major updates in the very near future. This is just a side hobby for me so I don't maintain this very often but I got you guys with some new features very soon! 🤘**
 
 ---
 
