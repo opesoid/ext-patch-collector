@@ -6,7 +6,7 @@
 
 If you have questions or run into any issues, please contact me.
 
-- Website: https://opes.dev  
+- Website: https://opes.dev (down due to rebuild)
 - Support Email: support@opes.dev  
 - GitHub: https://github.com/opesoid 
 
