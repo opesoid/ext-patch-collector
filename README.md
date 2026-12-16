@@ -16,7 +16,7 @@ If you have questions or run into any issues, please contact me.
 
 A browser extension that enhances your experience on the Line6 CustomTone website by providing advanced features for downloading and organizing guitar patches.
 
-![Patch Collector](https://github.com/opesoid/patch-collector/blob/main/icons/icon128.png?raw=true)
+![Patch Collector](https://github.com/opesoid/ext-patch-collector/blob/main/icons/icon128.png?raw=true)
 
 ## Features
 
@@ -38,10 +38,10 @@ The easiest and most secure way to install Patch Collector is directly through t
 
 ### Manual Installation (Alternative/Legacy)
 
-This method is primarily for developers or users who need to install a specific legacy version from this archived repository.
+This method is primarily for developers or users who need to install a specific legacy version from this GitHub repository.
 
 1.  **Download the Source Code:**
-    * Download the [Source Code](https://github.com/opesoid/patch-collector/archive/refs/heads/main.zip) from this GitHub repo.
+    * Download the [Source Code](https://github.com/opesoid/ext-patch-collector/releases/latest) from this GitHub repo.
     * **Important:** Unzip the downloaded file into a dedicated folder on your computer. Remember where you save this folder.
 
 2.  **Install in Chrome:**
